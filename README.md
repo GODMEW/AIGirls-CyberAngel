@@ -21,7 +21,7 @@
 
 > 如果用在了商业项目里，拜托拜托，请务必来 B 站关注一下 [@混沌之神虚妄喵](https://space.bilibili.com/85816940) 吧！
 
-[拿立绘](#art) · [玩组装器](./GPT娘-立绘组装器.html) · [下载酒馆卡](./SillyTavern/GPT.png) · [角色设定集](./角色设定集.md) · [查看授权](#license)
+[拿立绘](#art) · [下载分层 PSD](https://github.com/GODMEW/AIGirls-CyberAngel/releases/download/gpt-psd-v1.0/GPT-CyberAngel-PSD.zip) · [玩组装器](./GPT娘-立绘组装器.html) · [下载酒馆卡](./SillyTavern/GPT.png) · [角色设定集](./角色设定集.md) · [查看授权](#license)
 
 ## 01　初华·姬披缇 / 初華ジピティ
 
@@ -52,7 +52,7 @@
 
 想自己配表情？下载 [GPT娘立绘组装器](./GPT娘-立绘组装器.html)，双击 HTML 文件即可用浏览器离线打开。可以分别切换左右手势与表情，单独隐藏光环、翅膀、尾巴和屏幕，再一键导出透明 PNG。预览时即使切到特写，导出的也是完整全身图。
 
-只想做头像、桌宠或视频，下载 PNG 就够了。
+需要编辑图层？[下载分层 PSD（ZIP，55.25 MiB）](https://github.com/GODMEW/AIGirls-CyberAngel/releases/download/gpt-psd-v1.0/GPT-CyberAngel-PSD.zip)，解压后即可打开 6230 × 8493 的原始分层文件。只想做头像、桌宠或视频，下载 PNG 就够了。
 
 ## 把 GPT娘 带回 SillyTavern
 
@@ -74,9 +74,9 @@
 
 ## 使用授权（CC BY 4.0）
 
-本资源包内包含的所有角色设定、高清立绘差分，均由 **虚妄喵** 负责企划统筹与角色设计草案，自费委托 **《叛逆神魂》开发组** 细化，最终由 **虚妄喵** 整理发行并向社区公开分享。
+本资源包内包含的所有角色设定、高清立绘差分及分层 PSD 源文件，均由 **虚妄喵** 负责企划统筹与角色设计草案，自费委托 **《叛逆神魂》开发组** 细化，最终由 **虚妄喵** 整理发行并向社区公开分享。
 
-本包采用 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 国际许可协议（完整条款见[许可协议中文正文](https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans)），适用于本包内的原创角色设定、立绘、酒馆角色卡，以及立绘组装器中由企划方享有权利的代码与素材。附赠的《叛逆神魂》宣传图仅作游戏介绍，不在本开源授权范围内。
+本包采用 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** 国际许可协议（完整条款见[许可协议中文正文](https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans)），适用于本包内的原创角色设定、立绘、分层 PSD、酒馆角色卡，以及立绘组装器中由企划方享有权利的代码与素材。附赠的《叛逆神魂》宣传图仅作游戏介绍，不在本开源授权范围内。
 
 ### 1. 使用条件
 
